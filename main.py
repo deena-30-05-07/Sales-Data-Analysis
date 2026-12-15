@@ -1,5 +1,5 @@
 """
-Week 2 - Sales Data Analysis Using Python
+Sales Data Analysis Using Python
 Run: python main.py
 
 Features:
