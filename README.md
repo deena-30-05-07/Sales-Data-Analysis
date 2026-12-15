@@ -1,4 +1,4 @@
-# Week 2 — Sales Data Analysis Using Python
+# Sales Data Analysis Using Python
 
 ## Project overview
 This project analyzes sales records using Python, Pandas, NumPy, and Matplotlib.
@@ -18,7 +18,7 @@ This project analyzes sales records using Python, Pandas, NumPy, and Matplotlib.
 
 ## Setup in VS Code (Windows)
 1. Extract the project ZIP.
-2. Open the extracted `Sales_Data_Analysis_Week2` folder in VS Code.
+2. Open the extracted `Sales_Data_Analysis` folder in VS Code.
 3. Open **Terminal → New Terminal**.
 4. Install the libraries:
 
